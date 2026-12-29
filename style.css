@@ -13,3 +13,4 @@ p,ul{margin:0 0 14px}li{margin:4px 0}.dim{color:var(--dim)}
 footer{margin-top:56px;padding-top:18px;padding-bottom:36px;border-top:1px solid var(--line);color:var(--dim);font-size:15px}
 @media(max-width:620px){.game{grid-template-columns:minmax(0,1fr)}.game img{max-width:220px}}
 .game+p{margin-top:24px}
+.button{display:inline-block;background:var(--glow);color:var(--bg);font-weight:600;text-decoration:none;padding:10px 20px;border-radius:12px}.button:hover{text-decoration:underline}
